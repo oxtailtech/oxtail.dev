@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gruvgle privacy — Oxtail Technology</title>
+  <meta name="description" content="How gruvgle, a personal Mac app, uses the YouTube and Apple Music access its user gives it.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'><path d='M.5 .5V8.5H1.5V.5H2.5V8.5' fill='none' stroke='%23ededed' stroke-width='.6'/><path d='M3.5 8.5V.5H4.5V8.5H5.5V.5H6.5V8.5H7.5V.5H8.5V8.5' fill='none' stroke='%23555' stroke-width='.6'/></svg>">
+  <style>
+    :root { --bg:#000; --fg:#ededed; --muted:#8a8a8a; --faint:#4a4a4a; --visor:#5fd3e6; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.7 ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace; -webkit-font-smoothing:antialiased; }
+    main { max-width:44rem; margin:0 auto; padding:4rem 16px; }
+    h1 { font-size:22px; font-weight:500; margin:0 0 1.5rem; }
+    h2 { font-size:11px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin:2.5rem 0 0.5rem; }
+    a { color:var(--fg); text-decoration:underline; text-decoration-color:var(--faint); text-underline-offset:3px; } a:hover { text-decoration-color:var(--visor); }
+    a:focus-visible { outline:1px solid var(--fg); outline-offset:3px; }
+    .muted { color:var(--muted); font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">&larr; gruvgle</a></p>
+    <h1>gruvgle privacy</h1>
+    <p class="muted">Last updated 2026-12-06</p>
+
+    <p>gruvgle is a personal Mac app with one user. It runs on that user's Mac. There is no gruvgle server, no account with us, and no analytics.</p>
+
+    <h2>YouTube</h2>
+    <p>When its user signs in to YouTube from gruvgle (shown by Google as "Gruv Digs"), gruvgle uses that access only to:</p>
+    <ul>
+      <li>create a private playlist for each of its lanes;</li>
+      <li>rename those playlists when a lane changes;</li>
+      <li>read the videos saved to those playlists: each video's ID, title, channel name and description;</li>
+      <li>list the user's playlists, to notice when one of gruvgle's has been deleted.</li>
+    </ul>
+    <p>It never deletes anything, uploads anything, comments, rates, or touches any playlist or video it didn't create, except to read the videos saved to its own playlists.</p>
+
+    <h2>What is kept, and where</h2>
+    <p>The sign-in is kept in the Keychain on the user's Mac. The videos' IDs, titles, channel names, and any label named in a description are kept in gruvgle's database on the same Mac. Nothing is sent to Oxtail Technology.</p>
+
+    <h2>What is shared</h2>
+    <p>To dig for music, gruvgle sends the artist and title it read from a saved video, and nothing else from YouTube, to Claude, Anthropic's AI model, run on the user's Mac through Claude Code under the user's own Anthropic account. That is the feature the user turned on: digging outward from what they saved. gruvgle doesn't sell, share, or use this data for anything else, and no data from YouTube is used for advertising or to train AI models.</p>
+    <p>gruvgle's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Apple Music</h2>
+    <p>With the user's permission, given in macOS, gruvgle creates private playlists in the user's Apple Music library and adds songs to them. It reads those playlists back to see what the user removed.</p>
+
+    <h2>Turning it off</h2>
+    <p>Sign out of YouTube in gruvgle's Settings, or remove "Gruv Digs" at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Music access can be turned off in System Settings, Privacy &amp; Security, Media &amp; Apple Music. Deleting gruvgle's database removes everything it kept.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:hello@oxtail.dev">hello@oxtail.dev</a></p>
+
+    <p class="muted">Oxtail Technology LLC, New York.</p>
+  </main>
+</body>
+</html>
